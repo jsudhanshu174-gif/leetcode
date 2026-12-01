@@ -815,6 +815,7 @@
 | [0184-department-highest-salary](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0184-department-highest-salary) |
 | [0577-employee-bonus](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0577-employee-bonus) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+| [0619-biggest-single-number](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0619-biggest-single-number) |
 | [1045-customers-who-bought-all-products](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1070-product-sales-analysis-iii) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
