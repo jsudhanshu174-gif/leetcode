@@ -72,6 +72,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jsudhanshu174-gif/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/jsudhanshu174-gif/leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -89,6 +90,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/jsudhanshu174-gif/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/jsudhanshu174-gif/leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3360-stone-removal-game](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -510,6 +512,7 @@
 | [1019-next-greater-node-in-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1472-design-browser-history) |
 | [2487-remove-nodes-from-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jsudhanshu174-gif/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Minimax
 |  |
 | ------- |
