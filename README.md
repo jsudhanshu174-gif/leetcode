@@ -831,6 +831,7 @@
 | [0182-duplicate-emails](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0184-department-highest-salary) |
 | [0577-employee-bonus](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0577-employee-bonus) |
+| [0584-find-customer-referee](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0595-big-countries) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0619-biggest-single-number](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0619-biggest-single-number) |
