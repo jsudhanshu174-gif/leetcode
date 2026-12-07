@@ -68,6 +68,9 @@ public:
             return true;
         return false;
     }
+    ~MyCircularDeque() {
+    delete[] arr;
+}
 };
 
 /**
