@@ -309,6 +309,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0611-valid-triangle-number](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0611-valid-triangle-number) |
+| [0622-design-circular-queue](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0645-set-mismatch) |
@@ -603,6 +604,7 @@
 | [0237-delete-node-in-a-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0328-odd-even-linked-list) |
 | [0382-linked-list-random-node](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0382-linked-list-random-node) |
+| [0622-design-circular-queue](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -621,6 +623,7 @@
 | [0155-min-stack](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0707-design-linked-list) |
 | [0729-my-calendar-i](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0729-my-calendar-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -657,6 +660,7 @@
 | [0225-implement-stack-using-queues](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0622-design-circular-queue) |
 ## Monotonic Queue
 |  |
 | ------- |
