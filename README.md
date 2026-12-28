@@ -523,6 +523,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0232-implement-queue-using-stacks) |
@@ -646,6 +647,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0622-design-circular-queue) |
@@ -744,6 +746,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -787,6 +790,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -831,6 +835,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Indexed Tree
@@ -898,4 +903,8 @@
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0382-linked-list-random-node) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
