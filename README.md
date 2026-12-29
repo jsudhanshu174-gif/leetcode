@@ -756,6 +756,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
@@ -807,6 +808,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
@@ -854,6 +856,7 @@
 | [0099-recover-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0099-recover-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Indexed Tree
 |  |
