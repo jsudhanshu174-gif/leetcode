@@ -658,6 +658,7 @@
 | [0641-design-circular-deque](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0707-design-linked-list) |
 | [0729-my-calendar-i](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0729-my-calendar-i) |
+| [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1472-design-browser-history](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
@@ -761,6 +762,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Depth-First Search
 |  |
@@ -816,6 +818,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Breadth-First Search
 |  |
@@ -831,6 +834,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
+| [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 ## Number Theory
 |  |
 | ------- |
