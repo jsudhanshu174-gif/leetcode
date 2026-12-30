@@ -585,6 +585,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -783,6 +784,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Binary Tree
 |  |
@@ -828,6 +830,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
 ## Number Theory
 |  |
 | ------- |
@@ -939,4 +942,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
