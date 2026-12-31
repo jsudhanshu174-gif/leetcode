@@ -450,6 +450,7 @@
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0493-reverse-pairs](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0912-sort-an-array) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -481,6 +482,7 @@
 | [0678-valid-parenthesis-string](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0881-boats-to-save-people) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [1675-minimize-deviation-in-array](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1675-minimize-deviation-in-array) |
 ## Sliding Window
 |  |
@@ -768,6 +770,7 @@
 | [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -793,6 +796,7 @@
 | [0547-number-of-provinces](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0547-number-of-provinces) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -826,6 +830,7 @@
 | [0919-complete-binary-tree-inserter](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0919-complete-binary-tree-inserter) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -877,6 +882,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1382-balance-a-binary-search-tree](https://github.com/jsudhanshu174-gif/leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Indexed Tree
 |  |
 | ------- |
